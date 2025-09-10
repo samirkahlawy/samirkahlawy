@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there 👋, I'm Samir Kahlawy  
 
-<!--
-**samirkahlawy/samirkahlawy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Second-year student at Faculty of Computers & AI - Cairo University  
+💻 Passionate about **C++, Python, Flutter, and AI**  
+🌱 Currently learning Data Structures & Algorithms, and Mobile App Development  
+📚 Interested in Open Source and Problem Solving  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills  
+- Programming: C++(basics & OOP & data structures), Python, Dart  
+- Mobile: Flutter  
+- Tools: Git, GitHub, VS Code, Android Studio, CLion
+
+---
+
+## 📫 Contact Me  
+- Email: **samirkahlawy025@gmail.com**  
+- GitHub: [github.com/samirkahlawy](https://github.com/samirkahlawy)  
+- LinkedIn: [linkedin.com/in/samirkahlawy](https://linkedin.com/in/samirkahlawy)  
+
+---
+⭐️ From [samirkahlawy](https://github.com/samirkahlawy)
