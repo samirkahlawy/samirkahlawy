@@ -17,7 +17,9 @@
 ## 📫 Contact Me  
 - Email: **samirkahlawy025@gmail.com**  
 - GitHub: [github.com/samirkahlawy](https://github.com/samirkahlawy)  
-- LinkedIn: [linkedin.com/in/samirkahlawy](https://linkedin.com/in/samirkahlawy)  
+- LinkedIn: [linkedin.com/in/samirkahlawy](www.linkedin.com/in/
+samir-kahlawy-b4096436a
+)  
 
 ---
 ⭐️ From [samirkahlawy](https://github.com/samirkahlawy)
