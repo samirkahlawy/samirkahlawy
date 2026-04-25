@@ -2,14 +2,15 @@
 
 🎓 Second-year student at Faculty of Computers & AI - Cairo University  
 💻 Passionate about **C++, Python, Flutter, and AI**  
-🌱 Currently learning Data Structures & Algorithms, and Mobile App Development  
+🌱 Currently building Mobile Apps & websites  
 📚 Interested in Open Source and Problem Solving  
 
 ---
 
 ## 🚀 Skills  
-- Programming: C++(basics & OOP & data structures), Python, Dart  
-- Mobile: Flutter  
+- Programming: C++💪, Python, Dart, Java, HTML & CSS &JS
+- Mobile: Flutter
+- BackEnd:Django
 - Tools: Git, GitHub, VS Code, Android Studio, CLion
 
 ---
